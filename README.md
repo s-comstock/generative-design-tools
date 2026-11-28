@@ -2,7 +2,7 @@
 
 Small browser-based tools for generating patterns, textures and effects that stay consistent and on brand. Adjust the controls to get endless variations, then export the result.
 
-**Live site:** https://s-comstock.github.io/Generative-design-tools/
+**Live site:** https://s-comstock.github.io/generative-design-tools/
 
 ![Pattern Field sample output](pattern-field/preview.jpg)
 
